@@ -2,19 +2,19 @@
 
 En esta actividad, usaremos sintaxis Markdown y jugaremos un poco con las posibilidades que tenemos.
 
-## 1. Formatos de texto y listas
+## 1. Formatos de texto
 
 `Texto en formato de código`: Poniendo al inicio y al final del texto a resaltar una comilla inversa
+
 **Texto en negrita**: Poniendo al inicio y al final del texto a resaltar dos asteriscos 
+
 *Texto en cursiva*: Poniendo al inicio y al final del texto a resaltar un asterisco
+
 ~~Texto Tachado~~: Poniendo al inicio y al final del texto a resaltar dos virguillas
+
 También puntualizar que se pueden combinar estos de distintas maneras, como tener los tres formatos a la vez ~~***de esta manera***~~
 
-### 1.1. Listas de herramientas y pasos de trabajo
-
-**Herramientas habituales en desarrollo web (lista desordenada y anidada):
-
-### 1.1. Listas de herramientas y pasos de trabajo
+## 2. Listas
 
 **Herramientas habituales en desarrollo web (lista desordenada y anidada):**
 * Editores de código
@@ -34,11 +34,9 @@ También puntualizar que se pueden combinar estos de distintas maneras, como ten
 4. Confirmar los cambios en el historial mediante `git commit`.
 5. Subir las confirmaciones al repositorio remoto con `git push`.
 
-## 2. Ejemplos de código y recursos web
+## 3. Ejemplos de código y recursos web
 
 Para documentar proyectos técnicos es imprescindible incluir fragmentos de código con resaltado de sintaxis según el lenguaje utilizado.
-
-### 2.1. Bloques de código en distintos lenguajes
 
 **Bloque de código en python**
 ```python
@@ -65,11 +63,11 @@ int main() {
     return 0;
 }
 ```
-## 3. Imagen 
+## 4. Imagen 
 
 ![Logo de Markdown](img/images.png)
 
-## 4. Tabla
+## 5. Tabla
 
 Nombre | Apellidos | Edad | 
 :--- | :---: | ---: |
@@ -81,6 +79,11 @@ Roberto | Iniesta Ojea | 63
 
 Es de obligatoria importancia añadir una segunda fila para que sea una tabla, en esta línea además se especifica la alineación del texto
 
-##  5. Cita
+##  6. Cita
 
 > Para hacer una cita debes usar el signo "mayor que" ">"
+
+## 7. Enlaces 
+* [Enlace Github](https://github.com/)
+* [Enlace página centro](https://www3.gobiernodecanarias.org/medusa/edublog/iespuertodelacruztelesforobravo/)
+* [Enlace MDN](https://developer.mozilla.org/es/)
